@@ -1,0 +1,147 @@
+/* 一平米 — 文章数据源（唯一事实来源）
+ * ============================================================
+ * 新增一篇文章的步骤：
+ *   1. 在 columns/ 目录下新建文章的 .html 文件
+ *   2. 在下方数组追加一条记录（slug 就是文件名，不含 .html）
+ *   3. 首页「精选 / 最新」和专栏页会自动更新，无需再改 HTML
+ *
+ * 字段说明：
+ *   slug      文件名（不含 .html），路径固定为 columns/<slug>.html
+ *   title     文章标题
+ *   cat       分类 id：mind / action / emotion / body / relation / direction
+ *   catLabel  分类显示名
+ *   tagClass  标签样式：direction 用 'tag-clay'，其余留空
+ *   excerpt   列表摘要
+ *   date      发布日期 YYYY-MM-DD（「最新」按此字段倒序）
+ *   read      阅读时长（分钟）
+ *   featured  是否进入首页「精选」（建议最多 3 篇）
+ * ============================================================
+ */
+window.YPM_POSTS = [
+  {
+    slug: 'direction-in-fog',
+    title: '迷茫不是你的问题，但没有坐标会是',
+    cat: 'direction', catLabel: '方向与决策', tagClass: 'tag-clay',
+    excerpt: '盘点真实的自己、看清现实约束、用小步验证代替空想。建立属于你的决策坐标系。',
+    date: '2026-09-18', read: 12, featured: true
+  },
+  {
+    slug: 'anti-comparison',
+    title: '把比较关掉：注意力是最贵的资源',
+    cat: 'mind', catLabel: '一平米思维', tagClass: '',
+    excerpt: '比较是偷走注意力的隐形税。看清它的机制，把注意力收回自己的一平米。',
+    date: '2026-09-12', read: 8, featured: true
+  },
+  {
+    slug: 'micro-habits',
+    title: '从整理桌面开始：最小可行的行动',
+    cat: 'action', catLabel: '一平米行动', tagClass: '',
+    excerpt: '改变不必从宏大决心开始。一个可控的小动作，就是一平米的起点。',
+    date: '2026-09-05', read: 9, featured: true
+  },
+  {
+    slug: 'emotion-space',
+    title: '守住情绪的一平米',
+    cat: 'emotion', catLabel: '守住情绪', tagClass: '',
+    excerpt: '焦虑时如何自我安顿，怎样不被他人的情绪裹挟。给内心留一块不被侵占的地方。',
+    date: '2026-08-28', read: 10, featured: false
+  },
+  {
+    slug: 'body-foundation',
+    title: '身体是这平米的地基',
+    cat: 'body', catLabel: '身体地基', tagClass: '',
+    excerpt: '睡眠、精力与久坐：不谈健身打卡，只谈如何稳住底层操作系统。',
+    date: '2026-08-20', read: 7, featured: false
+  },
+  {
+    slug: 'boundaries',
+    title: '人际中的一平米：学会拒绝',
+    cat: 'relation', catLabel: '关系与边界', tagClass: '',
+    excerpt: '边界不是冷漠，是保护自己有限的时间与精力。好好拒绝，是门必修课。',
+    date: '2026-08-12', read: 8, featured: false
+  },
+  {
+    slug: 'environment-design',
+    title: '环境设计：让好行为更容易发生',
+    cat: 'action', catLabel: '一平米行动', tagClass: '',
+    excerpt: '与其每天和诱惑搏斗，不如把手机放远、把书放近，重新摆好这一平米的家具。',
+    date: '2026-09-22', read: 9, featured: false
+  },
+  {
+    slug: 'task-breakdown',
+    title: '任务拆解：把大山变成台阶',
+    cat: 'action', catLabel: '一平米行动', tagClass: '',
+    excerpt: '拖延不是因为任务难，而是因为它模糊。拆到能立刻动手，人就自然走得上去了。',
+    date: '2026-09-29', read: 10, featured: false
+  },
+  {
+    slug: 'deep-work',
+    title: '注意力管理：深度工作的入门',
+    cat: 'action', catLabel: '一平米行动', tagClass: '',
+    excerpt: '真正稀缺的不是时间，而是不被打断的一整块注意力。找到并保护你的高能时段。',
+    date: '2026-10-06', read: 11, featured: false
+  },
+  {
+    slug: 'sleep',
+    title: '睡眠：守住最便宜的续航',
+    cat: 'body', catLabel: '身体地基', tagClass: '',
+    excerpt: '熬夜是拿第二天的清醒度买单。守住睡眠，就守住了一平米的地基。',
+    date: '2026-09-24', read: 8, featured: false
+  },
+  {
+    slug: 'desk-tidying',
+    title: '收纳：桌面即心境',
+    cat: 'body', catLabel: '身体地基', tagClass: '',
+    excerpt: '整理这一平米，是最直观的“我能掌控生活”的练习。有序的桌面，带来安定的心。',
+    date: '2026-10-01', read: 7, featured: false
+  },
+  {
+    slug: 'focus-space',
+    title: '专注：在公共空间里造一个结界',
+    cat: 'body', catLabel: '身体地基', tagClass: '',
+    excerpt: '用一套固定的小仪式，在喧闹的宿舍里圈出属于你的一平米安静。',
+    date: '2026-10-08', read: 8, featured: false
+  },
+  {
+    slug: 'self-inventory',
+    title: '盘点真实的自己：决策的起点是事实',
+    cat: 'direction', catLabel: '方向与决策', tagClass: 'tag-clay',
+    excerpt: '能力、资源、兴趣、性格——上看星空之前，先低头看清脚下的土地。',
+    date: '2026-09-26', read: 11, featured: false
+  },
+  {
+    slug: 'control-boundary',
+    title: '分清可控与不可控：把力气用在对的地方',
+    cat: 'direction', catLabel: '方向与决策', tagClass: 'tag-clay',
+    excerpt: '看清边界，是为了安心经营边界内的那一平米，而不是为环境自我攻击。',
+    date: '2026-10-03', read: 10, featured: false
+  },
+  {
+    slug: 'small-experiments',
+    title: '用小步验证代替空想：方向是试出来的',
+    cat: 'direction', catLabel: '方向与决策', tagClass: 'tag-clay',
+    excerpt: '把纠结的大选择，变成两周就能完成的小实验。用真实反馈代替想象。',
+    date: '2026-10-10', read: 10, featured: false
+  },
+  {
+    slug: 'involution',
+    title: '内卷与努力的通货膨胀',
+    cat: 'mind', catLabel: '一平米思维', tagClass: '',
+    excerpt: '当努力变成入场券，个体怎么办？看清机制，跳出无意义的消耗。',
+    date: '2026-09-28', read: 11, featured: false
+  },
+  {
+    slug: 'attention-economy',
+    title: '注意力被平台收割的现实',
+    cat: 'mind', catLabel: '一平米思维', tagClass: '',
+    excerpt: '“就刷五分钟”结果一小时没了。看清机制，把注意力主权拿回来。',
+    date: '2026-10-05', read: 10, featured: false
+  },
+  {
+    slug: 'multiple-lives',
+    title: '成功叙事的单一化，与多元生活的可能',
+    cat: 'mind', catLabel: '一平米思维', tagClass: '',
+    excerpt: '当成功只剩一种模板，偏离它的人都会觉得自己失败。而生活不止一种活法。',
+    date: '2026-10-12', read: 11, featured: false
+  }
+];
