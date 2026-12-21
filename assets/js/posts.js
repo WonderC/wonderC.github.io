@@ -185,5 +185,47 @@ window.YPM_POSTS = [
     cat: 'relation', catLabel: '关系与边界', tagClass: '',
     excerpt: '把别人的评价当数据，不要当判决。反馈用来校准自我认知，不用来替你定方向。',
     date: '2026-12-21', read: 11, featured: false
+  },
+  {
+    slug: 'identity-labels',
+    title: '「我就是这样的人」：标签如何替你关上门',
+    cat: 'mind', catLabel: '一平米思维', tagClass: '',
+    excerpt: '标签本是描述，慢慢变成了边界。做一次标签审计，把身份句改写回可检验的情境句。',
+    date: '2026-12-21', read: 12, featured: false
+  },
+  {
+    slug: 'small-deliverables',
+    title: '从输入到交付：让作品替你回答「我适合什么」',
+    cat: 'action', catLabel: '一平米行动', tagClass: '',
+    excerpt: '收藏、笔记、课程都算输入，只有交付会产生反馈。用最小可交付物拿到真实回音。',
+    date: '2026-12-21', read: 11, featured: false
+  },
+  {
+    slug: 'self-judgment',
+    title: '别把复盘做成审判：自我攻击如何遮住真实的你',
+    cat: 'emotion', catLabel: '守住情绪', tagClass: '',
+    excerpt: '「我怎么这么废」只给结论不给信息。把审判句改成观察句，才看得清真实的边界。',
+    date: '2026-12-21', read: 11, featured: false
+  },
+  {
+    slug: 'sustainable-pace',
+    title: '别用冲刺的方式过四年：身体的长期主义',
+    cat: 'body', catLabel: '身体地基', tagClass: '',
+    excerpt: '通宵赶完、周末补觉、考完再养身体。用「最低维持线」代替一次次重启。',
+    date: '2026-12-21', read: 10, featured: false
+  },
+  {
+    slug: 'possible-selves',
+    title: '你能想到的未来，来自你见过的人',
+    cat: 'relation', catLabel: '关系与边界', tagClass: '',
+    excerpt: '问题不在想象力，在信息样本太窄。用五次跨样本访谈，把候选选项集扩容。',
+    date: '2026-12-21', read: 12, featured: false
+  },
+  {
+    slug: 'after-the-choice',
+    title: '选完之后：与「另一条路」相处',
+    cat: 'direction', catLabel: '方向与决策', tagClass: 'tag-clay',
+    excerpt: '反复怀疑未必是选错，可能是没给选择留出经营期。可逆性分类、不复核期与固定复盘节点。',
+    date: '2026-12-21', read: 12, featured: false
   }
 ];
