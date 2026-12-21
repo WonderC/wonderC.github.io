@@ -143,5 +143,47 @@ window.YPM_POSTS = [
     cat: 'mind', catLabel: '一平米思维', tagClass: '',
     excerpt: '当成功只剩一种模板，偏离它的人都会觉得自己失败。而生活不止一种活法。',
     date: '2026-10-12', read: 11, featured: false
+  },
+  {
+    slug: 'value-ordering',
+    title: '价值排序：当「想要」和「该要」冲突时',
+    cat: 'direction', catLabel: '方向与决策', tagClass: 'tag-clay',
+    excerpt: '什么都想要，是排序没做完。用取舍而非清单，看清自己真正在意什么。',
+    date: '2026-12-21', read: 12, featured: false
+  },
+  {
+    slug: 'borrowed-desires',
+    title: '你以为的「我」，有多少是别人给的',
+    cat: 'mind', catLabel: '一平米思维', tagClass: '',
+    excerpt: '很多「我想要」经不起三次追问。分清自己感到的和被期待感到的，是自我认知的第一道题。',
+    date: '2026-12-21', read: 11, featured: false
+  },
+  {
+    slug: 'action-records',
+    title: '用记录代替决心：让行动告诉你你是谁',
+    cat: 'action', catLabel: '一平米行动', tagClass: '',
+    excerpt: '你不是不够了解自己，是只用回忆了解自己。一周不评价的行为日志，比一百次决心更能看清方向。',
+    date: '2026-12-21', read: 10, featured: false
+  },
+  {
+    slug: 'anxiety-as-signal',
+    title: '焦虑在替你回答一个重要问题',
+    cat: 'emotion', catLabel: '守住情绪', tagClass: '',
+    excerpt: '焦虑不是要你安静下来，是要你把那件事说出来。顺着它，往往能摸到自己在乎什么。',
+    date: '2026-12-21', read: 11, featured: false
+  },
+  {
+    slug: 'energy-ledger',
+    title: '精力账本：你不是懒，是能量被透支了',
+    cat: 'body', catLabel: '身体地基', tagClass: '',
+    excerpt: '时间等量，能量不等。把「我是不是不够努力」换成「我今天有多少可用的能量」。',
+    date: '2026-12-21', read: 10, featured: false
+  },
+  {
+    slug: 'others-as-mirror',
+    title: '从别人眼里看见自己，也看见局限',
+    cat: 'relation', catLabel: '关系与边界', tagClass: '',
+    excerpt: '把别人的评价当数据，不要当判决。反馈用来校准自我认知，不用来替你定方向。',
+    date: '2026-12-21', read: 11, featured: false
   }
 ];
