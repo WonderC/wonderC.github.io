@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一平米 · 站点图标</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 40px 24px 64px; background: #F8F6F2; color: #2C2C2C;
+         font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; line-height: 1.7; }
+  .wrap { max-width: 860px; margin: 0 auto; }
+  h1 { font-family: "Songti SC", "STSong", serif; font-weight: 500; font-size: 26px; margin: 0 0 6px; }
+  .sub { color: #6B6B6B; font-size: 14px; margin: 0 0 32px; }
+  .card { padding: 28px; margin-bottom: 16px; background: #F1EEE8; border: 1px solid #E5E0D8; border-radius: 10px; }
+  .label { font-size: 12px; color: #6B6B6B; letter-spacing: .06em; margin: 0 0 18px; }
+  .hero { display: flex; align-items: center; gap: 40px; flex-wrap: wrap; }
+  .hero img { width: 160px; height: 160px; display: block; }
+  .hero-text { flex: 1; min-width: 240px; }
+  .hero-text h2 { font-family: "Songti SC", "STSong", serif; font-weight: 500; font-size: 20px; margin: 0 0 10px; }
+  .hero-text p { font-size: 13px; color: #6B6B6B; margin: 0 0 8px; }
+  .sizes { display: flex; align-items: flex-end; gap: 40px; flex-wrap: wrap; }
+  .cell { text-align: center; }
+  .cell img { display: block; margin: 0 auto 8px; }
+  .cell span { font-size: 11px; color: #6B6B6B; }
+  .tagbar { display: inline-flex; align-items: center; gap: 8px; background: #fff;
+            border: 1px solid #E5E0D8; border-radius: 6px 6px 0 0; padding: 8px 14px;
+            font-size: 12px; color: #6B6B6B; }
+  .tagbar img { display: block; }
+  .dark { background: #2C2C2C; border-color: #2C2C2C; }
+  .dark .label, .dark .cell span { color: #B9B4AA; }
+  .files { font-size: 13px; color: #6B6B6B; margin: 0; }
+  .files code { font-family: ui-monospace, Menlo, monospace; font-size: 12px; color: #5E7A5E; }
+  .note { font-size: 13px; color: #6B6B6B; margin-top: 30px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>一平米 · 站点图标</h1>
+  <p class="sub">最终方案 06「叠方框」。纯 SVG，站点规范色草木绿 #5E7A5E，已接入全站页面。</p>
+
+  <div class="card">
+    <p class="label">主图</p>
+    <div class="hero">
+      <img src="favicon.svg" alt="一平米图标：两个错位叠放的方框与一点绿">
+      <div class="hero-text">
+        <h2>叠方框</h2>
+        <p>两个错位的细线方框：后面淡的一格是起点，前面实的一格是慢慢扩展后的一平米。</p>
+        <p>右下角一点实心绿，像落下的种子，也像「守住这一格」的标记。</p>
+        <p>呼应域名气质：克制、有边界感、从微小处慢慢生长。缩到 16px 仍有清晰的方框轮廓与一点绿。</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <p class="label">实际尺寸（favicon 主要出现在 16px 的标签页）</p>
+    <div class="sizes">
+      <div class="cell"><img src="favicon.svg" width="64" height="64" alt=""><span>64px</span></div>
+      <div class="cell"><img src="favicon.svg" width="32" height="32" alt=""><span>32px</span></div>
+      <div class="cell"><img src="favicon.svg" width="16" height="16" alt=""><span>16px</span></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <p class="label">标签页模拟</p>
+    <div class="tagbar"><img src="favicon.svg" width="16" height="16" alt="">一平米</div>
+  </div>
+
+  <div class="card dark">
+    <p class="label">深色背景下的表现</p>
+    <div class="sizes">
+      <div class="cell"><img src="favicon.svg" width="64" height="64" alt=""><span>64px</span></div>
+      <div class="cell"><img src="favicon.svg" width="32" height="32" alt=""><span>32px</span></div>
+      <div class="cell"><img src="favicon.svg" width="16" height="16" alt=""><span>16px</span></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <p class="label">交付文件</p>
+    <p class="files"><code>favicon.svg</code> 主图标（SVG）　<code>favicon-32.png</code> 32px 回退　<code>apple-touch-icon.png</code> 180px iOS 主屏幕图标</p>
+    <p class="files" style="margin-top:10px">全站 28 个页面的 &lt;head&gt; 均已接入 icon 与 apple-touch-icon 引用。</p>
+  </div>
+
+  <p class="note">其余候选方案已清理，仅保留最终方案。</p>
+</div>
+</body>
+</html>
