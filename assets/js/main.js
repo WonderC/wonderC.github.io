@@ -23,20 +23,6 @@
     else if (href !== '/' && path.indexOf(href) === 0) a.setAttribute('aria-current', 'page');
   });
 
-  // 订阅表单：静态站无后端，给出提示
-  var form = document.querySelector('.subscribe-form');
-  if (form) {
-    form.addEventListener('submit', function (e) {
-      e.preventDefault();
-      var input = form.querySelector('input[type="email"]');
-      var note = form.parentElement.querySelector('.form-note');
-      if (input && input.value && note) {
-        note.textContent = '感谢关注。订阅功能即将开放，届时会有精选内容送到你的邮箱。';
-        input.value = '';
-      }
-    });
-  }
-
   // ---------------------------------------------------------------
   // 文章卡片渲染：数据来自 assets/js/posts.js（唯一事实来源）
   // 首页「精选 / 最新」与专栏列表共用同一套渲染逻辑

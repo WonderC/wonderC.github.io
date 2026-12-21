@@ -336,30 +336,6 @@ strong { font-weight: 600; color: var(--ink); }
 .topic-card h3 { margin: 8px 0; }
 .topic-card p { color: var(--ink-soft); font-size: .92rem; margin: 0; }
 
-/* ---------- 订阅框 ---------- */
-.subscribe {
-  background: var(--surface);
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  padding: var(--s4);
-  text-align: center;
-}
-.subscribe h2 { margin-bottom: var(--s2); }
-.subscribe p { color: var(--ink-soft); margin-bottom: var(--s3); }
-.subscribe-form { display: flex; gap: 10px; max-width: 420px; margin-inline: auto; }
-.subscribe-form input {
-  flex: 1;
-  padding: 11px 14px;
-  border: 1px solid var(--line);
-  border-radius: var(--radius-sm);
-  background: var(--bg);
-  color: var(--ink);
-  font-size: .92rem;
-  min-width: 0;
-}
-.subscribe-form input:focus { outline: none; border-color: var(--green); }
-.form-note { font-size: .78rem; color: var(--ink-faint); margin-top: var(--s2); }
-
 /* ---------- 工具箱 ---------- */
 .tool-item {
   padding: var(--s3) 0;
@@ -418,7 +394,6 @@ strong { font-weight: 600; color: var(--ink); }
   .nav-links a[aria-current="page"]::after { display: none; }
   .grid-2, .grid-3 { grid-template-columns: 1fr; }
   .wrap, .measure { width: min(calc(100% - 36px), var(--wrap)); }
-  .subscribe-form { flex-direction: column; }
   .hero { padding-top: 72px; }
   .section-head { flex-direction: column; gap: 6px; }
 }
