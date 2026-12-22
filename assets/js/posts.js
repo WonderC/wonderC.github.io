@@ -227,5 +227,47 @@ window.YPM_POSTS = [
     cat: 'direction', catLabel: '方向与决策', tagClass: 'tag-clay',
     excerpt: '反复怀疑未必是选错，可能是没给选择留出经营期。可逆性分类、不复核期与固定复盘节点。',
     date: '2026-12-21', read: 12, featured: false
+  },
+  {
+    slug: 'future-self',
+    title: '「以后再说」：你正在把生活推给一个陌生人',
+    cat: 'mind', catLabel: '一平米思维', tagClass: '',
+    excerpt: '未来自我连续性、时间贴现与四年的「临时感」。把远期叙事兑换成这周一个可核对的动作。',
+    date: '2026-12-22', read: 12, featured: false
+  },
+  {
+    slug: 'parallel-paths',
+    title: '「都留条后路」的代价：多线程如何稀释方向感',
+    cat: 'action', catLabel: '一平米行动', tagClass: '',
+    excerpt: '四条线各推三小时，切换成本让自我认知失去分辨率。用主线制、继续与退出条件重新分配一平米。',
+    date: '2026-12-22', read: 12, featured: false
+  },
+  {
+    slug: 'uncertainty-tolerance',
+    title: '急着要答案，往往只是受不了「还不知道」',
+    cat: 'emotion', catLabel: '守住情绪', tagClass: '',
+    excerpt: '仓促收口常是给焦虑止痛。区分信息不足与不适感，给悬着的状态装一个有日期的容器。',
+    date: '2026-12-22', read: 12, featured: false
+  },
+  {
+    slug: 'state-before-choice',
+    title: '疲惫时的「我不适合」，可能只是身体状态在说话',
+    cat: 'body', catLabel: '身体地基', tagClass: '',
+    excerpt: '内感受与状态依赖判断：身体读数会被误读成方向结论。设一道状态门槛，跨状态各问一次。',
+    date: '2026-12-22', read: 12, featured: false
+  },
+  {
+    slug: 'family-expectations',
+    title: '父母的期待，怎么听才不弄丢自己的方向',
+    cat: 'relation', catLabel: '关系与边界', tagClass: '',
+    excerpt: '顺从和对抗都仍被期待定义。把那句话拆成信息、担忧与要求，做一次非对抗式的方向谈话。',
+    date: '2026-12-22', read: 13, featured: false
+  },
+  {
+    slug: 'ordinary-day',
+    title: '你向往的可能是宣传片：把一条路还原成普通的一天',
+    cat: 'direction', catLabel: '方向与决策', tagClass: 'tag-clay',
+    excerpt: '结果偏好不等于过程偏好。用一日还原表、过程偏好清单与最糟日常测试，先看日常再谈方向。',
+    date: '2026-12-22', read: 13, featured: false
   }
 ];
