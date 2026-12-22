@@ -536,3 +536,25 @@ strong { font-weight: 600; color: var(--ink); }
   .layer .layer-num { font-size: 1.5rem; }
   .hub h2 .h2-note { display: block; margin: 4px 0 0; }
 }
+
+/* ---------- 浏览量统计（不蒜子，渐进增强：加载失败则隐藏） ---------- */
+.footer-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px 16px;
+}
+.visit-stats {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2px 14px;
+  font-variant-numeric: tabular-nums;
+}
+.article-views {
+  margin: 0 0 6px;
+  font-size: .82rem;
+  color: var(--ink-faint);
+  font-variant-numeric: tabular-nums;
+}
