@@ -397,3 +397,142 @@ strong { font-weight: 600; color: var(--ink); }
   .hero { padding-top: 72px; }
   .section-head { flex-direction: column; gap: 6px; }
 }
+
+/* ==========================================================================
+   认知成长体系（cognition/）
+   ========================================================================== */
+.subnav {
+  display: flex; flex-wrap: wrap; gap: 8px;
+  margin-top: var(--s4); padding-top: var(--s3);
+  border-top: 1px solid var(--line);
+}
+.subnav a {
+  font-size: .88rem; color: var(--ink-soft);
+  padding: 6px 14px; border: 1px solid var(--line);
+  border-radius: 999px; background: transparent;
+  transition: border-color .2s, color .2s, background .2s;
+}
+.subnav a:hover { border-color: var(--green); color: var(--green-deep); background: var(--green-tint); }
+.subnav a[aria-current="page"] { border-color: var(--green); color: var(--green-deep); background: var(--green-tint); }
+
+.hub { padding-bottom: var(--s5); }
+.hub p { max-width: 46em; color: var(--ink-soft); }
+.hub p.lead { color: var(--ink-soft); }
+.hub h2 { margin-top: var(--s5); margin-bottom: var(--s2); font-size: clamp(1.4rem, 3vw, 1.75rem); }
+.hub h2:first-child { margin-top: 0; }
+.hub h2 .h2-note {
+  font-family: var(--font-sans); font-size: .82rem; font-weight: 500;
+  color: var(--ink-faint); margin-left: 10px; letter-spacing: .04em;
+}
+.hub h3 { margin-top: var(--s4); margin-bottom: var(--s2); font-size: 1.2rem; }
+.hub ol, .hub ul { padding-left: 1.4em; margin-bottom: 1.2em; }
+.hub li { margin-bottom: .5em; max-width: 46em; color: var(--ink-soft); }
+.hub li strong { color: var(--ink); }
+.hub .panel li { color: var(--ink-soft); }
+
+.panel {
+  background: var(--surface); border: 1px solid var(--line);
+  border-radius: var(--radius); padding: var(--s3);
+}
+.panel-accent { border-left: 2px solid var(--green); }
+.panel h3 { margin: 0 0 6px; font-size: 1.15rem; }
+.panel p:last-child { margin-bottom: 0; }
+.panel .panel-lead {
+  font-family: var(--font-serif); font-size: 1.3rem; line-height: 1.6;
+  color: var(--ink); max-width: none;
+}
+
+.info-band {
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 18px;
+  padding: var(--s2) var(--s3); margin-bottom: var(--s4);
+  background: var(--green-tint); border-radius: var(--radius);
+  font-size: .88rem; color: var(--green-deep);
+}
+.info-band span { display: inline-flex; align-items: baseline; gap: 6px; }
+
+.module-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--s3); margin-top: var(--s3); }
+.module-card {
+  background: var(--surface); border: 1px solid var(--line);
+  border-radius: var(--radius); padding: var(--s3);
+}
+.module-card .num {
+  font-family: var(--font-serif); font-size: .88rem;
+  color: var(--clay); letter-spacing: .1em;
+}
+.module-card h3 { margin: 6px 0 10px; font-size: 1.25rem; }
+.module-card dl { margin: 0; }
+.module-card dt { font-size: .78rem; letter-spacing: .06em; color: var(--ink-faint); margin-top: 10px; }
+.module-card dd { margin: 3px 0 0; font-size: .93rem; color: var(--ink-soft); line-height: 1.65; }
+.module-card .rel {
+  margin-top: 14px; padding-top: 10px;
+  border-top: 1px solid var(--line-soft);
+  font-size: .84rem; color: var(--ink-faint); line-height: 1.75;
+}
+.module-card .rel a { color: var(--green-deep); border-bottom: 1px solid var(--green-tint); }
+
+.layer-grid { display: grid; gap: var(--s2); margin-top: var(--s3); }
+.layer {
+  display: grid; grid-template-columns: 64px 1fr; gap: var(--s3);
+  padding: var(--s3); background: var(--surface);
+  border: 1px solid var(--line); border-radius: var(--radius);
+}
+.layer .layer-num {
+  font-family: var(--font-serif); font-size: 1.9rem; line-height: 1.1;
+  color: var(--clay);
+}
+.layer h3 { margin: 0 0 6px; font-size: 1.2rem; }
+.layer h3 span {
+  font-family: var(--font-sans); font-size: .82rem; font-weight: 500;
+  color: var(--ink-faint); margin-left: 8px;
+}
+.layer p { margin: 0 0 6px; font-size: .95rem; color: var(--ink-soft); max-width: none; }
+.layer p:last-child { margin-bottom: 0; }
+.layer .ask { color: var(--ink); }
+.layer .meta-line { font-size: .84rem; color: var(--ink-faint); }
+
+.table-wrap {
+  overflow-x: auto; margin: var(--s3) 0 var(--s4);
+  border: 1px solid var(--line); border-radius: var(--radius);
+  background: var(--surface);
+}
+.plan-table { width: 100%; min-width: 680px; border-collapse: collapse; font-size: .92rem; line-height: 1.65; }
+.plan-table th {
+  text-align: left; font-size: .78rem; font-weight: 600; letter-spacing: .06em;
+  color: var(--ink-soft); background: var(--surface-2);
+  padding: 10px 14px; border-bottom: 1px solid var(--line); white-space: nowrap;
+}
+.plan-table td {
+  padding: 12px 14px; vertical-align: top;
+  border-bottom: 1px solid var(--line-soft); color: var(--ink-soft);
+}
+.plan-table tr:last-child td { border-bottom: 0; }
+.plan-table td:first-child { font-family: var(--font-serif); color: var(--clay); white-space: nowrap; }
+.plan-table td.plan-title { color: var(--ink); font-weight: 600; }
+.plan-table td.plan-title strong { color: var(--ink); }
+
+.badge {
+  display: inline-block; font-size: .74rem; padding: 2px 9px;
+  border-radius: 999px; background: var(--surface-2); color: var(--ink-soft);
+  white-space: nowrap; font-weight: 500;
+}
+.badge-green { background: var(--green-tint); color: var(--green-deep); }
+.badge-clay { background: var(--clay-tint); color: var(--clay); }
+
+.series-goal { margin: 0 0 4px; max-width: 46em; color: var(--ink-soft); font-size: .95rem; }
+.hub .series-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px; margin-top: var(--s5); }
+.hub .series-head h2 { margin: 0; }
+
+.hub .link-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: var(--s3); }
+
+@media (max-width: 860px) {
+  .module-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 720px) {
+  .module-grid { grid-template-columns: 1fr; }
+  .layer {
+    grid-template-columns: 44px 1fr; gap: var(--s2);
+    padding: var(--s2) var(--s2) var(--s2) var(--s3);
+  }
+  .layer .layer-num { font-size: 1.5rem; }
+  .hub h2 .h2-note { display: block; margin: 4px 0 0; }
+}
