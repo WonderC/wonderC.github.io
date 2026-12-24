@@ -269,5 +269,47 @@ window.YPM_POSTS = [
     cat: 'direction', catLabel: '方向与决策', tagClass: 'tag-clay',
     excerpt: '结果偏好不等于过程偏好。用一日还原表、过程偏好清单与最糟日常测试，先看日常再谈方向。',
     date: '2026-12-22', read: 13, featured: false
+  },
+  {
+    slug: 'narrative-self',
+    title: '你给自己讲的那套故事，删掉了多少事实',
+    cat: 'mind', catLabel: '一平米思维', tagClass: '',
+    excerpt: '叙事同一性让过去显得连贯，也删掉了方向需要的证据。用事实/解释分栏与三版本叙事，让事实单独待一会儿。',
+    date: '2026-12-24', read: 12, featured: false
+  },
+  {
+    slug: 'fluency-trap',
+    title: '「看懂了」不等于「会了」：熟悉感如何骗过你的自我评估',
+    cat: 'action', catLabel: '一平米行动', tagClass: '',
+    excerpt: '加工流畅性与解释性深度错觉：重读带来的掌握感不是能力信号。用闭卷提取与能力审计表重新校准「我会什么」。',
+    date: '2026-12-24', read: 12, featured: false
+  },
+  {
+    slug: 'emotion-granularity',
+    title: '「就是有点烦」：情绪粒度低，会让你看不清自己在乎什么',
+    cat: 'emotion', catLabel: '守住情绪', tagClass: '',
+    excerpt: '词越少，能从情绪里读出的信息越少。用三维标注、词族分级与对症小动作，把「有点烦」多问一层。',
+    date: '2026-12-24', read: 12, featured: false
+  },
+  {
+    slug: 'body-clock',
+    title: '「早上就是不行」未必是懒：昼夜节律与社会时差',
+    cat: 'body', catLabel: '身体地基', tagClass: '',
+    excerpt: '时型与社会时差：把早八的昏沉从自律问题还原成两张时刻表错位，再用一周清醒度曲线把高能窗口对齐任务。',
+    date: '2026-12-24', read: 12, featured: false
+  },
+  {
+    slug: 'weak-ties',
+    title: '最亲近的人，往往最不能告诉你未来能怎样',
+    cat: 'relation', catLabel: '关系与边界', tagClass: '',
+    excerpt: '同质性与网络密度让小圈子信息冗余。画一张关系-信息图，分清支持型与增量型关系，每月做一次低压力弱连接维护。',
+    date: '2026-12-24', read: 13, featured: false
+  },
+  {
+    slug: 'outside-view',
+    title: '「别人走这条路用了多久」：用外部视角校准你对未来的估计',
+    cat: 'direction', catLabel: '方向与决策', tagClass: 'tag-clay',
+    excerpt: '规划谬误让内部视角系统性偏乐观。用可证伪的估计句、参考类取样、三段估计与预验尸，给判断多一条出处。',
+    date: '2026-12-24', read: 13, featured: false
   }
 ];
